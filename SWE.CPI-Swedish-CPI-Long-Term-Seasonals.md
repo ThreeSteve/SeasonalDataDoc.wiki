@@ -1,3 +1,18 @@
+
+
+
+
+
+|<img width="50" alt="SEK" src="https://github.com/riskevolution/MarkDownTools/assets/99689011/81c1edf4-adb6-4391-9ef8-a83dbd2c5577"> | "SEK.CPI.1980" | "SEK CPI" | 
+|---------|----------|---------|
+
+|<img width="50" alt="AUS" src="https://github.com/riskevolution/MarkDownTools/assets/99689011/f34ce3eb-ff5e-43eb-820c-8df5fcac5324"> | "AUS.CPI.1980" | "Australia CPI" | 
+|---------|----------|---------|
+
+|<img width="50" alt="EUR" src="https://github.com/riskevolution/MarkDownTools/assets/99689011/65afc58e-abb0-4dc0-878d-68f3aff1cbb8"> | "EUR.HICP.2015" | "Eurzone EA20" | 
+|---------|----------|---------|
+
+
 ### Month-on-Month Ratios 
 #### MoM Table
 Example
@@ -87,7 +102,7 @@ Example December factors for Swedish CPI
 
 #### MoM CSV - Locked Decemeber
 
-|<img width="25" alt="image" src="https://github.com/riskevolution/ReflexServerManagement/assets/99689011/fc712df4-4f90-499e-b6b9-11070bda9f06"> | IndexName | Sweden CPI | 
+|<img width="25" alt="image" src="https://github.com/riskevolution/ReflexServerManagement/assets/99689011/fc712df4-4f90-499e-b6b9-11070bda9f06"> |  Sweden CPI | 
 |---------|----------|---------|
 
 | CSV Data | Month-On-Month Seasonal Ratios | 
@@ -205,7 +220,7 @@ Example Quarterly March Locked factors for Swedish CPI
 
 #### Quarterly Ratios - Locked March
 
-|<img width="25" alt="image" src="https://github.com/riskevolution/ReflexServerManagement/assets/99689011/fc712df4-4f90-499e-b6b9-11070bda9f06"> | IndexName | Sweden CPI | 
+|<img width="25" alt="image" src="https://github.com/riskevolution/ReflexServerManagement/assets/99689011/fc712df4-4f90-499e-b6b9-11070bda9f06"> |  Sweden CPI | 
 |---------|----------|---------|
 
 
