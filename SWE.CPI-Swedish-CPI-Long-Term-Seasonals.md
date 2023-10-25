@@ -1,15 +1,7 @@
 
 
 
-
-
 |<img width="50" alt="SEK" src="https://github.com/riskevolution/MarkDownTools/assets/99689011/81c1edf4-adb6-4391-9ef8-a83dbd2c5577"> | "SEK.CPI.1980" | "SEK CPI" | 
-|---------|----------|---------|
-
-|<img width="50" alt="AUS" src="https://github.com/riskevolution/MarkDownTools/assets/99689011/f34ce3eb-ff5e-43eb-820c-8df5fcac5324"> | "AUS.CPI.1980" | "Australia CPI" | 
-|---------|----------|---------|
-
-|<img width="50" alt="EUR" src="https://github.com/riskevolution/MarkDownTools/assets/99689011/65afc58e-abb0-4dc0-878d-68f3aff1cbb8"> | "EUR.HICP.2015" | "Eurzone EA20" | 
 |---------|----------|---------|
 
 
