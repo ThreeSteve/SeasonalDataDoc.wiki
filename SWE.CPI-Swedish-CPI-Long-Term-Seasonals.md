@@ -102,7 +102,7 @@ Laspeyres-type index obtained by annually chain-linking 13-month (December to De
 
 #### MoM CSV - Locked December
 
-|<img width="25" alt="image" src="https://github.com/riskevolution/ReflexServerManagement/assets/99689011/fc712df4-4f90-499e-b6b9-11070bda9f06"> | SWE.CPI | MoM December Locked CSV | 
+|<img width="25" alt="image" src="https://github.com/riskevolution/ReflexServerManagement/assets/99689011/fc712df4-4f90-499e-b6b9-11070bda9f06"> | SWE.CPI | MoM CSV - Locked December | 
 |---------|----------|---------|
 
 
@@ -135,7 +135,7 @@ DEC.DEC,1.000000,+0.0
 ### Quarterly Ratios
 
 #### Quarterly Ratios Table
-|<img width="25" alt="image" src="https://github.com/riskevolution/ReflexServerManagement/assets/99689011/fc712df4-4f90-499e-b6b9-11070bda9f06"> | SWE.CPI | MoM Quarterly Table | 
+|<img width="25" alt="image" src="https://github.com/riskevolution/ReflexServerManagement/assets/99689011/fc712df4-4f90-499e-b6b9-11070bda9f06"> | SWE.CPI | Quarterly Table | 
 |---------|----------|---------|
 
 | MonthRange | Ratio    | Additive | 
@@ -145,9 +145,9 @@ DEC.DEC,1.000000,+0.0
 | JUN.SEP    | 1.001393 | +13.9    | 
 | SEP.DEC    | 1.000959 | +9.6     | 
 
-#### Quarterly Ratios
+#### Quarterly Ratios CSV
 
-|<img width="25" alt="image" src="https://github.com/riskevolution/ReflexServerManagement/assets/99689011/fc712df4-4f90-499e-b6b9-11070bda9f06"> | SWE.CPI | MoM Quarterly CSV | 
+|<img width="25" alt="image" src="https://github.com/riskevolution/ReflexServerManagement/assets/99689011/fc712df4-4f90-499e-b6b9-11070bda9f06"> | SWE.CPI | Quarterly CSV  | 
 |---------|----------|---------|
 
 
@@ -168,7 +168,7 @@ SEP.DEC,1.000959,+9.6
 
 
 
-#### CSV Quarterly Ratios - Locked December
+### Quarterly Ratios - Locked December
 
 #### Quarterly - Locked Dec Table
 
