@@ -1,7 +1,7 @@
 
 
 
-|<img width="50" alt="SEK" src="https://github.com/riskevolution/MarkDownTools/assets/99689011/81c1edf4-adb6-4391-9ef8-a83dbd2c5577"> | "SEK.CPI.1980" | "SEK CPI" | 
+|<img width="50" alt="SEK" src="https://github.com/riskevolution/MarkDownTools/assets/99689011/81c1edf4-adb6-4391-9ef8-a83dbd2c5577"> | SEK.CPI.1980 | SEK CPI | 
 |---------|----------|---------|
 
 
