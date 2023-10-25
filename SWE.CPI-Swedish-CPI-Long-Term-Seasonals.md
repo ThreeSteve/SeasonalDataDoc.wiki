@@ -17,7 +17,7 @@
 #### MoM Table
 Example
 
-|<img width="25" alt="image" src="https://github.com/riskevolution/ReflexServerManagement/assets/99689011/fc712df4-4f90-499e-b6b9-11070bda9f06"> | IndexName | Sweden CPI | 
+|<img width="25" alt="image" src="https://github.com/riskevolution/ReflexServerManagement/assets/99689011/fc712df4-4f90-499e-b6b9-11070bda9f06"> | SWE.CPI | Sweden CPI | 
 |---------|----------|---------|
 
 
@@ -45,7 +45,7 @@ Example
 
 #### MoM CSV 
 
-|<img width="25" alt="image" src="https://github.com/riskevolution/ReflexServerManagement/assets/99689011/fc712df4-4f90-499e-b6b9-11070bda9f06"> | IndexName | Sweden CPI | 
+|<img width="25" alt="image" src="https://github.com/riskevolution/ReflexServerManagement/assets/99689011/fc712df4-4f90-499e-b6b9-11070bda9f06"> | SWE.CPI | Sweden CPI | 
 |---------|----------|---------|
 
 | CSV Data | Month-On-Month Seasonal Ratios | 
@@ -100,9 +100,9 @@ Example December factors for Swedish CPI
 | DEC.DEC    | 1.000000 | +0.0     | 
 
 
-#### MoM CSV - Locked Decemeber
+#### MoM CSV - Locked December
 
-|<img width="25" alt="image" src="https://github.com/riskevolution/ReflexServerManagement/assets/99689011/fc712df4-4f90-499e-b6b9-11070bda9f06"> |  Sweden CPI | 
+|<img width="25" alt="image" src="https://github.com/riskevolution/ReflexServerManagement/assets/99689011/fc712df4-4f90-499e-b6b9-11070bda9f06"> | SWE.CPI | Sweden CPI | 
 |---------|----------|---------|
 
 | CSV Data | Month-On-Month Seasonal Ratios | 
@@ -147,7 +147,7 @@ Example Quarterly December factors for Swedish CPI
 
 ### Quarterly Ratios
 
-|<img width="25" alt="image" src="https://github.com/riskevolution/ReflexServerManagement/assets/99689011/fc712df4-4f90-499e-b6b9-11070bda9f06"> | IndexName | Sweden CPI | 
+|<img width="25" alt="image" src="https://github.com/riskevolution/ReflexServerManagement/assets/99689011/fc712df4-4f90-499e-b6b9-11070bda9f06"> | SWE.CPI | Sweden CPI | 
 |---------|----------|---------|
 
 
@@ -168,7 +168,7 @@ SEP.DEC,1.000959,+9.6
 
 
 
-#### CSV Quarterly Ratios - Locked Decemeber
+#### CSV Quarterly Ratios - Locked December
 
 #### Quarterly - Locked Dec Table
 
@@ -183,7 +183,7 @@ Example Quarterly December Locked factors for Swedish CPI
 
 #### Quarterly Ratios - Locked Dec CSV
 
-|<img width="25" alt="image" src="https://github.com/riskevolution/ReflexServerManagement/assets/99689011/fc712df4-4f90-499e-b6b9-11070bda9f06"> | IndexName | Sweden CPI | 
+|<img width="25" alt="image" src="https://github.com/riskevolution/ReflexServerManagement/assets/99689011/fc712df4-4f90-499e-b6b9-11070bda9f06"> | SWE.CPI | Sweden CPI | 
 |---------|----------|---------|
 
 
