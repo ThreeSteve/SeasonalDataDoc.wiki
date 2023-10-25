@@ -17,13 +17,13 @@
 #### MoM Table
 Example
 
-|<img width="25" alt="image" src="https://github.com/riskevolution/ReflexServerManagement/assets/99689011/fc712df4-4f90-499e-b6b9-11070bda9f06"> | SWE.CPI | Sweden CPI | 
+|<img width="25" alt="image" src="https://github.com/riskevolution/ReflexServerManagement/assets/99689011/fc712df4-4f90-499e-b6b9-11070bda9f06"> | SWE.CPI | MoM Table | 
 |---------|----------|---------|
 
 
 
-| Month-On-Month-Seasonal-Ratios | 
-|---------|
+
+
 
 
 | MonthRange | Ratio    | Additive | 
@@ -42,14 +42,14 @@ Example
 | NOV.DEC    | 1.001740 | +17.4    | 
 
 
-
-#### MoM CSV 
-
-|<img width="25" alt="image" src="https://github.com/riskevolution/ReflexServerManagement/assets/99689011/fc712df4-4f90-499e-b6b9-11070bda9f06"> | SWE.CPI | Sweden CPI | 
+#### MoM CSV
+|<img width="25" alt="image" src="https://github.com/riskevolution/ReflexServerManagement/assets/99689011/fc712df4-4f90-499e-b6b9-11070bda9f06"> | SWE.CPI | MoM CSV | 
 |---------|----------|---------|
 
-| CSV Data | Month-On-Month Seasonal Ratios | 
-|---------|---------|
+
+
+
+
 
 ```
 Type,Month-On-Month-Seasonal-Ratios
@@ -80,9 +80,9 @@ Normally locked to December = 1.0 in line with most major statatistic agencies a
 
 Laspeyres-type index obtained by annually chain-linking 13-month (December to December) indices used by most statistics agencies.
 
-#### MoM Dec Locked CSV
 
-Example December factors for Swedish CPI
+|<img width="25" alt="image" src="https://github.com/riskevolution/ReflexServerManagement/assets/99689011/fc712df4-4f90-499e-b6b9-11070bda9f06"> | SWE.CPI | MoM December Locked CSV | 
+|---------|----------|---------|
 
 | MonthRange | Ratio    | Additive | 
 |:-----------|----------|---------:|
@@ -102,11 +102,11 @@ Example December factors for Swedish CPI
 
 #### MoM CSV - Locked December
 
-|<img width="25" alt="image" src="https://github.com/riskevolution/ReflexServerManagement/assets/99689011/fc712df4-4f90-499e-b6b9-11070bda9f06"> | SWE.CPI | Sweden CPI | 
+|<img width="25" alt="image" src="https://github.com/riskevolution/ReflexServerManagement/assets/99689011/fc712df4-4f90-499e-b6b9-11070bda9f06"> | SWE.CPI | MoM December Locked CSV | 
 |---------|----------|---------|
 
-| CSV Data | Month-On-Month Seasonal Ratios | 
-|---------|---------|
+
+
 ```
 Type,Month-On-Month-Seasonal-Ratios-December-Locked
 Symbol,SWE.CPI.1980
@@ -134,9 +134,9 @@ DEC.DEC,1.000000,+0.0
 
 ### Quarterly Ratios
 
-### Quarterly Table
-
-Example Quarterly December factors for Swedish CPI
+#### Quarterly Table
+|<img width="25" alt="image" src="https://github.com/riskevolution/ReflexServerManagement/assets/99689011/fc712df4-4f90-499e-b6b9-11070bda9f06"> | SWE.CPI | MoM Quarterly Table | 
+|---------|----------|---------|
 
 | MonthRange | Ratio    | Additive | 
 |:-----------|----------|---------:|
@@ -145,9 +145,9 @@ Example Quarterly December factors for Swedish CPI
 | JUN.SEP    | 1.001393 | +13.9    | 
 | SEP.DEC    | 1.000959 | +9.6     | 
 
-### Quarterly Ratios
+#### Quarterly Ratios
 
-|<img width="25" alt="image" src="https://github.com/riskevolution/ReflexServerManagement/assets/99689011/fc712df4-4f90-499e-b6b9-11070bda9f06"> | SWE.CPI | Sweden CPI | 
+|<img width="25" alt="image" src="https://github.com/riskevolution/ReflexServerManagement/assets/99689011/fc712df4-4f90-499e-b6b9-11070bda9f06"> | SWE.CPI | MoM Quarterly CSV | 
 |---------|----------|---------|
 
 
