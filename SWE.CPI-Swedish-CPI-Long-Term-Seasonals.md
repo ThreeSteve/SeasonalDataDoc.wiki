@@ -194,11 +194,9 @@ DEC.SEP,1.004027,+40.3
 DEC.DEC,1.002353,+23.5
 ```
 
-### CSV Quarterly Ratios - Locked March
+### Quarterly Ratios - Locked March
 
-#### Swedish CPI
-
-Example Quarterly March Locked factors for Swedish CPI
+####  Quarterly Ratios - Locked Mar CSV
 
 |<img width="25" alt="image" src="https://github.com/riskevolution/ReflexServerManagement/assets/99689011/fc712df4-4f90-499e-b6b9-11070bda9f06"> | SWE.CPI | Quarterly Table - March Locked | 
 |---------|----------|---------|
@@ -210,7 +208,7 @@ Example Quarterly March Locked factors for Swedish CPI
 | MAR.DEC    | 1.004990 | +49.9    | 
 | MAR.MAR    | 1.000000 | +0.0     | 
 
-#### Quarterly Ratios - Locked March
+####  Quarterly Ratios - Locked Dec CSV
 
 |<img width="25" alt="image" src="https://github.com/riskevolution/ReflexServerManagement/assets/99689011/fc712df4-4f90-499e-b6b9-11070bda9f06"> | SWE.CPI | Quarterly CSV - March Locked | 
 |---------|----------|---------|
