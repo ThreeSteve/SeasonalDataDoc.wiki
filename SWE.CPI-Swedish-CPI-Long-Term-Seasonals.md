@@ -81,7 +81,7 @@ Normally locked to December = 1.0 in line with most major statatistic agencies a
 Laspeyres-type index obtained by annually chain-linking 13-month (December to December) indices used by most statistics agencies.
 
 
-|<img width="25" alt="image" src="https://github.com/riskevolution/ReflexServerManagement/assets/99689011/fc712df4-4f90-499e-b6b9-11070bda9f06"> | SWE.CPI | MoM December Locked CSV | 
+|<img width="25" alt="image" src="https://github.com/riskevolution/ReflexServerManagement/assets/99689011/fc712df4-4f90-499e-b6b9-11070bda9f06"> | SWE.CPI | MoM December Locked Table | 
 |---------|----------|---------|
 
 | MonthRange | Ratio    | Additive | 
